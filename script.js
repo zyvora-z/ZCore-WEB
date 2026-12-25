@@ -8,7 +8,7 @@ if(menu&&nav){
 const year=document.getElementById("year");if(year)year.textContent=new Date().getFullYear();
 const languageButton=document.querySelector(".lang-toggle");
 const translations={
-"Features":"امکانات","How it works":"نحوهٔ کار","FAQ":"پرسش‌های متداول","Download ↗":"دانلود ↗","Performance":"کارایی","Processes":"فرایندها","Storage":"ذخیره‌سازی","Network":"شبکه","System":"سیستم","ZYVORA / SYSTEM TOOLS":"ZYVORA / ابزارهای سیستم","8 logical processors":"۸ پردازندهٔ منطقی","4.0 GB / 7.9 GB":"۴٫۰ گیگابایت / ۷٫۹ گیگابایت","95.4 GB free":"۹۵٫۴ گیگابایت آزاد","GB":"گیگابایت","CPU":"پردازنده","RAM":"رم",
+"Features":"امکانات","● Windows x64":"● ویندوز ۶۴ بیتی","● Free build":"● نسخهٔ رایگان","● By Zyvora":"● ساختهٔ زیوورا","● DOWNLOAD CENTER":"● مرکز دانلود","How it works":"نحوهٔ کار","FAQ":"پرسش‌های متداول","Download ↗":"دانلود ↗","Performance":"کارایی","Processes":"فرایندها","Storage":"ذخیره‌سازی","Network":"شبکه","System":"سیستم","ZYVORA / SYSTEM TOOLS":"ZYVORA / ابزارهای سیستم","8 logical processors":"۸ پردازندهٔ منطقی","4.0 GB / 7.9 GB":"۴٫۰ گیگابایت / ۷٫۹ گیگابایت","95.4 GB free":"۹۵٫۴ گیگابایت آزاد","GB":"گیگابایت","CPU":"پردازنده","RAM":"رم",
 "WINDOWS SYSTEM MONITOR":"پایشگر سیستم ویندوز","BY ZYVORA":"ساختهٔ زیوورا",
 "Your system.":"سیستم شما.","At a glance.":"در یک نگاه.",
 "A focused desktop dashboard for the essentials: CPU, memory, storage, processes and network activity. Clear system insight, without the clutter.":"داشبوردی متمرکز برای پردازنده، حافظه، ذخیره‌سازی، فرایندها و شبکه؛ اطلاعاتی روشن و بدون شلوغی.",
@@ -40,6 +40,8 @@ function applyLanguage(lang){
  while((n=walker.nextNode())){if(n.__sourceText===undefined)n.__sourceText=n.nodeValue;const raw=n.__sourceText,trim=raw.trim(),t=translations[trim];n.nodeValue=lang==="fa"&&t?raw.replace(trim,t):raw;}
  document.documentElement.lang=lang==="fa"?"fa":"en";document.documentElement.dir=lang==="fa"?"rtl":"ltr";
  if(languageButton){languageButton.textContent=lang==="fa"?"English":"فارسی";languageButton.setAttribute("aria-pressed",String(lang==="fa"));languageButton.setAttribute("aria-label",lang==="fa"?"Switch to English":"تغییر زبان به فارسی");}
+ if(menu){const isOpen=nav?.classList.contains("open");menu.setAttribute("aria-label",lang==="fa"?(isOpen?"بستن ناوبری":"باز کردن ناوبری"):(isOpen?"Close navigation":"Open navigation"));}
+ if(nav)nav.setAttribute("aria-label",lang==="fa"?"ناوبری اصلی":"Primary navigation");
  try{localStorage.setItem("zcore-language",lang);}catch(e){}
 }
 let saved="en";try{saved=localStorage.getItem("zcore-language")==="fa"?"fa":"en";}catch(e){}
