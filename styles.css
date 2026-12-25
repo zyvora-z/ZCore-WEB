@@ -20,3 +20,7 @@ html[dir="rtl"] .visual,html[dir="rtl"] .window{direction:ltr}
 html[dir="rtl"] .bars{right:auto;left:26px}
 html[dir="rtl"] .link{direction:rtl}
 @media(max-width:640px){.lang-toggle{align-self:flex-start}html[dir="rtl"] .heading{display:block}}
+
+/* Keep the brand on the left and navigation on the right in both languages. */
+.nav{direction:ltr}
+.nav nav{direction:ltr}
