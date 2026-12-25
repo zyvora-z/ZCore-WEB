@@ -3,24 +3,3 @@
 
 /* Language switch */
 .lang-toggle{border:1px solid #ff334f70;border-radius:6px;padding:9px 13px;background:#1a1018;color:#ff8797;font:700 12px Tahoma,Arial,sans-serif;cursor:pointer}
-html[dir="rtl"] body{font-family:Tahoma,Arial,sans-serif;direction:rtl}
-html[dir="rtl"] .eyebrow{letter-spacing:0}
-html[dir="rtl"] .eyebrow b{margin-left:8px;margin-right:0}
-html[dir="rtl"] .eyebrow span{margin-right:8px;margin-left:0}
-html[dir="rtl"] .heading,html[dir="rtl"] .copy,html[dir="rtl"] .howgrid>div:first-child,html[dir="rtl"] .downloadbox>div:first-child,html[dir="rtl"] .faq,html[dir="rtl"] .lastinner>div{text-align:right}
-html[dir="rtl"] .heading{flex-direction:row}
-html[dir="rtl"] .actions,html[dir="rtl"] .pills{flex-direction:row}
-html[dir="rtl"] .downloadbox{direction:rtl}
-html[dir="rtl"] .get{direction:rtl}
-html[dir="rtl"] .notice{direction:rtl}
-html[dir="rtl"] .steps article{direction:rtl}
-html[dir="rtl"] .foot,html[dir="rtl"] .copyright{direction:rtl}
-html[dir="rtl"] .brand,html[dir="rtl"] .logo{direction:ltr}
-html[dir="rtl"] .visual,html[dir="rtl"] .window{direction:ltr}
-html[dir="rtl"] .bars{right:auto;left:26px}
-html[dir="rtl"] .link{direction:rtl}
-@media(max-width:640px){.lang-toggle{align-self:flex-start}html[dir="rtl"] .heading{display:block}}
-
-/* Keep the brand on the left and navigation on the right in both languages. */
-.nav{direction:ltr}
-.nav nav{direction:ltr}
