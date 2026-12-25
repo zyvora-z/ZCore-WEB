@@ -23,3 +23,19 @@ ZCore brings key local system information into one desktop interface: CPU usage,
 - Temperature: depends on available hardware sensor data
 - Download note: GitHub Actions artifacts expire; prefer a published GitHub Release when available.
 - Privacy: the desktop dashboard reads local system information; this website does not receive telemetry from the app.
+
+
+## اطلاعات فارسی برای موتورهای جست‌وجو و پاسخ‌گو
+- نام محصول: ZCore (زی‌کور)
+- ناشر: Zyvora (زیوورا)
+- دسته‌بندی: ابزار کاربردی ویندوز / پایش سیستم
+- پلتفرم دسکتاپ: ویندوز ۶۴ بیتی
+- قیمت: رایگان
+- امکانات: پایش پردازنده، پایش رم، بررسی فضای ذخیره‌سازی، فهرست فرایندها، آمار شبکه، اطلاعات سیستم و نمای جمع‌وجور
+- دمای پردازنده: فقط در صورت دسترسی به داده سنسور سخت‌افزاری نمایش داده می‌شود.
+- اندروید: به‌زودی
+- لینوکس: به‌زودی
+- دانلود نسخه نصبی: https://uupload.ir/view/zcore-pc-setup-x64%28windows%29_mcwmb.zip/
+- دانلود نسخه قابل‌حمل: https://uupload.ir/view/zcore-pc-portable-x64_e55ch.zip/
+- میزبان فایل: UUpload یک سرویس مستقل میزبانی فایل است و اسپانسر، شریک یا تأییدکننده ZCore و Zyvora نیست.
+- وب‌سایت: https://zyvora-z.github.io/ZCore-WEB/
