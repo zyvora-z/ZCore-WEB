@@ -8,6 +8,7 @@ if(menu&&nav){
 const year=document.getElementById("year");if(year)year.textContent=new Date().getFullYear();
 const languageButton=document.querySelector(".lang-toggle");
 const translations={
+"Features":"امکانات","How it works":"نحوهٔ کار","FAQ":"پرسش‌های متداول","Download ↗":"دانلود ↗","Performance":"کارایی","Processes":"فرایندها","Storage":"ذخیره‌سازی","Network":"شبکه","System":"سیستم","ZYVORA / SYSTEM TOOLS":"ZYVORA / ابزارهای سیستم","8 logical processors":"۸ پردازندهٔ منطقی","4.0 GB / 7.9 GB":"۴٫۰ گیگابایت / ۷٫۹ گیگابایت","95.4 GB free":"۹۵٫۴ گیگابایت آزاد","GB":"گیگابایت","CPU":"پردازنده","RAM":"رم",
 "WINDOWS SYSTEM MONITOR":"پایشگر سیستم ویندوز","BY ZYVORA":"ساختهٔ زیوورا",
 "Your system.":"سیستم شما.","At a glance.":"در یک نگاه.",
 "A focused desktop dashboard for the essentials: CPU, memory, storage, processes and network activity. Clear system insight, without the clutter.":"داشبوردی متمرکز برای پردازنده، حافظه، ذخیره‌سازی، فرایندها و شبکه؛ اطلاعاتی روشن و بدون شلوغی.",
@@ -36,7 +37,7 @@ const translations={
 };
 function applyLanguage(lang){
  const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;
- while((n=walker.nextNode())){if(!n.hasAttribute?.("data-x")){}if(n.__sourceText===undefined)n.__sourceText=n.nodeValue;const raw=n.__sourceText,trim=raw.trim(),t=translations[trim];n.nodeValue=lang==="fa"&&t?raw.replace(trim,t):raw;}
+ while((n=walker.nextNode())){if(n.__sourceText===undefined)n.__sourceText=n.nodeValue;const raw=n.__sourceText,trim=raw.trim(),t=translations[trim];n.nodeValue=lang==="fa"&&t?raw.replace(trim,t):raw;}
  document.documentElement.lang=lang==="fa"?"fa":"en";document.documentElement.dir=lang==="fa"?"rtl":"ltr";
  if(languageButton){languageButton.textContent=lang==="fa"?"English":"فارسی";languageButton.setAttribute("aria-pressed",String(lang==="fa"));languageButton.setAttribute("aria-label",lang==="fa"?"Switch to English":"تغییر زبان به فارسی");}
  try{localStorage.setItem("zcore-language",lang);}catch(e){}
