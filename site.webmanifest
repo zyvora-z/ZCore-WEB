@@ -1,1 +1,1 @@
-{"name":"ZCore by Zyvora","short_name":"ZCore","description":"System tools by Zyvora","start_url":"/ZCore-WEB/","display":"standalone","background_color":"#090a0e","theme_color":"#090a0e","icons":[{"src":"assets/favicon.svg","sizes":"any","type":"image/svg+xml"}]}
+{"name":"ZCore by Zyvora","short_name":"ZCore","description":"System tools by Zyvora","start_url":"/ZCore-WEB/","scope":"/ZCore-WEB/","display":"standalone","background_color":"#090a0e","theme_color":"#090a0e","icons":[{"src":"/ZCore-WEB/assets/favicon.svg","sizes":"any","type":"image/svg+xml"}]}
