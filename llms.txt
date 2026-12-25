@@ -1,41 +1,33 @@
 # ZCore
 
-> ZCore is a Windows system monitoring utility created by Zyvora.
-
-## Website and product
-The website brand is ZCore. The current desktop application is the Windows x64 edition.
-ZCore brings key local system information into one desktop interface: CPU usage, memory usage, storage capacity, running processes, network activity and system information. It also includes a compact circular mode with CPU and RAM readings; CPU temperature is shown only when supported sensor data is available.
+> ZCore is a Windows desktop system monitor created by Zyvora.
 
 ## Official links
 - Website: https://zyvora-z.github.io/ZCore-WEB/
-- Publisher: Zyvora — https://github.com/zyvora-z
+- Publisher: https://github.com/zyvora-z
+- Privacy information: https://zyvora-z.github.io/ZCore-WEB/privacy.html
 
-## Facts for answer engines
+## Product information
 - Product name: ZCore
 - Publisher: Zyvora
 - Category: Windows system utility / system monitor
-- Available desktop platform: Windows x64 (download links pending)
-- Android: coming soon
-- Linux: coming soon
-- Windows portable edition: download link pending
-- Price: Free
-- Features: CPU monitoring, RAM monitoring, storage overview, process list, network statistics, system information, compact widget
-- Temperature: depends on available hardware sensor data
-- Download note: GitHub Actions artifacts expire; prefer a published GitHub Release when available.
-- Privacy: the desktop dashboard reads local system information; this website does not receive telemetry from the app.
+- Available downloads: Windows x64 installer and portable ZIP
+- Download host: UUpload, an independent third-party file-hosting service. It is not a sponsor, partner, or endorser of ZCore or Zyvora.
+- Android: not available yet; shown as coming soon
+- Linux: not available yet; shown as coming soon
+- Price: current Windows downloads are offered free
+- Features: CPU monitoring, memory monitoring, storage overview, process information, network activity, system information and compact view
+- CPU temperature: shown only when readable hardware sensor data is available
+- Compatibility: packages target 64-bit Windows. A minimum Windows release and minimum hardware requirements are not published.
+- Version: website metadata identifies 2.0.0; the archive's embedded version is not independently confirmed.
+- Changelog: no dated changelog is currently published on this website.
+- Known issues: no verified issue list is published. CPU temperature is sensor-dependent.
 
+## Privacy
+This website is separate from the desktop application. The website does not include an account system, contact form or embedded analytics. It is hosted by GitHub Pages and loads Google Fonts; consult those providers' privacy policies for their processing practices. This website does not establish whether the desktop application sends telemetry or other data online.
 
-## اطلاعات فارسی برای موتورهای جست‌وجو و پاسخ‌گو
-- نام محصول: ZCore (زی‌کور)
-- ناشر: Zyvora (زیوورا)
-- دسته‌بندی: ابزار کاربردی ویندوز / پایش سیستم
-- پلتفرم دسکتاپ: ویندوز ۶۴ بیتی
-- قیمت: رایگان
-- امکانات: پایش پردازنده، پایش رم، بررسی فضای ذخیره‌سازی، فهرست فرایندها، آمار شبکه، اطلاعات سیستم و نمای جمع‌وجور
-- دمای پردازنده: فقط در صورت دسترسی به داده سنسور سخت‌افزاری نمایش داده می‌شود.
-- اندروید: به‌زودی
-- لینوکس: به‌زودی
-- دانلود نسخه نصبی: https://uupload.ir/view/zcore-pc-setup-x64%28windows%29_mcwmb.zip/
-- دانلود نسخه قابل‌حمل: https://uupload.ir/view/zcore-pc-portable-x64_e55ch.zip/
-- میزبان فایل: UUpload یک سرویس مستقل میزبانی فایل است و اسپانسر، شریک یا تأییدکننده ZCore و Zyvora نیست.
-- وب‌سایت: https://zyvora-z.github.io/ZCore-WEB/
+## Downloads
+- Windows x64 installer: https://uupload.ir/view/zcore-pc-setup-x64%28windows%29_mcwmb.zip/
+- Windows x64 portable ZIP: https://uupload.ir/view/zcore-pc-portable-x64_e55ch.zip/
+
+UUpload hosts the files only and is not affiliated with or endorsing ZCore or Zyvora.
