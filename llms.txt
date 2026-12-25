@@ -19,7 +19,6 @@
 - Features: CPU monitoring, memory monitoring, storage overview, process information, network activity, system information and compact view
 - CPU temperature: shown only when readable hardware sensor data is available
 - Compatibility: packages target 64-bit Windows. A minimum Windows release and minimum hardware requirements are not published.
-- Version: website metadata identifies 2.0.0; the archive's embedded version is not independently confirmed.
 - Changelog: no dated changelog is currently published on this website.
 - Known issues: no verified issue list is published. CPU temperature is sensor-dependent.
 
