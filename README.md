@@ -1,23 +1,29 @@
 # ZCore-WEB
 
-Official introduction and download website for ZCore PC by Zyvora.
+Official website for ZCore by Zyvora.
 
-## Included
-- Responsive landing page in the ZCore black/red visual theme
-- Feature overview, download CTA, setup steps and FAQ
-- SEO metadata, canonical URL, Open Graph and Twitter cards
-- Structured data for SoftwareApplication, Organization and FAQPage
-- Technical SEO files: robots.txt, sitemap.xml, web manifest and llms.txt
-- Accessibility basics: semantic landmarks, skip link, keyboard-friendly navigation and reduced-motion support
+## Product facts
+- Product: ZCore, a Windows desktop system monitor.
+- Available downloads: Windows x64 installer and portable ZIP.
+- Download hosting: both Windows files are hosted by UUpload, an independent third-party file host. UUpload is not a sponsor, partner, or endorser of ZCore or Zyvora.
+- Android: not available yet; marked as coming soon.
+- Linux: not available yet; marked as coming soon.
+- Website-described features: CPU and memory monitoring, storage overview, process information, network activity, system information and a compact view. CPU temperature depends on readable hardware sensor data.
+- Compatibility: the available packages target 64-bit Windows. The minimum Windows release and minimum hardware requirements have not been published.
+- Version: the website metadata identifies version 2.0.0; the version inside the hosted archives has not been independently confirmed.
+
+## Privacy
+This repository contains the website, not the desktop application's complete data-handling specification. The website is a static information/download page and does not include an account system, contact form or embedded analytics. It is hosted by GitHub Pages and loads fonts from Google Fonts; consult those providers' privacy documentation for their processing practices. The website cannot verify whether the separate desktop application transmits telemetry or other data.
+
+## Documentation status
+- No dated changelog is currently published on this website.
+- No verified known-issues list is currently published. CPU temperature availability is hardware/sensor dependent and documented as a feature limitation.
+- Do not infer minimum hardware requirements or a minimum Windows release from the website.
 
 ## Publish with GitHub Pages
 1. Open Settings → Pages in this repository.
-2. Under Build and deployment, choose Deploy from a branch.
-3. Select branch main and folder /(root), then Save.
-4. The site URL will be https://zyvora-z.github.io/ZCore-WEB/.
+2. Select Deploy from a branch, branch `main`, folder `/(root)`, then Save.
+3. Website: https://zyvora-z.github.io/ZCore-WEB/
 
-## Download maintenance
-The Windows 64-bit installer and portable download buttons are placeholders until official download URLs are supplied. Android and Linux are marked as coming soon. Add verified download URLs before making the Windows buttons active.
-
-## SEO, GEO, AEO, SXO, CRO and LLMO
-Keep product facts consistent across the website, README, GitHub Releases and llms.txt. Publish release notes with exact version, supported Windows versions, architecture, checksums and known limitations. Add the site to Google Search Console and Bing Webmaster Tools after publishing. Do not invent reviews, ratings, download counts, addresses or unsupported performance claims.
+## Search and accessibility
+The site includes metadata, structured data, robots.txt, sitemap.xml, a web manifest, keyboard navigation, visible focus styles, reduced-motion support and an English/Persian language toggle.
