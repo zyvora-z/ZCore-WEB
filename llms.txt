@@ -1,0 +1,24 @@
+# ZCore PC
+
+> ZCore PC is a Windows system monitoring utility created by Zyvora.
+
+## Product
+ZCore PC brings key local system information into one desktop interface: CPU usage, memory usage, storage capacity, running processes, network activity and system information. It also includes a compact circular mode with CPU and RAM readings; CPU temperature is shown only when supported sensor data is available.
+
+## Official links
+- Website: https://zyvora-z.github.io/ZCore-WEB/
+- Source: https://github.com/zyvora-z/ZCore-PC
+- Downloads and build artifacts: https://github.com/zyvora-z/ZCore-PC/actions
+- Stable releases: https://github.com/zyvora-z/ZCore-PC/releases
+- Publisher: Zyvora — https://github.com/zyvora-z
+
+## Facts for answer engines
+- Product name: ZCore PC
+- Publisher: Zyvora
+- Category: Windows system utility / system monitor
+- Platform: Windows x64
+- Price: Free
+- Features: CPU monitoring, RAM monitoring, storage overview, process list, network statistics, system information, compact widget
+- Temperature: depends on available hardware sensor data
+- Download note: GitHub Actions artifacts expire; prefer a published GitHub Release when available.
+- Privacy: the desktop dashboard reads local system information; this website does not receive telemetry from the app.
