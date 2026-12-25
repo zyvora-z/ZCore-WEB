@@ -3,3 +3,17 @@
 
 /* Language switch */
 .lang-toggle{border:1px solid #ff334f70;border-radius:6px;padding:9px 13px;background:#1a1018;color:#ff8797;font:700 12px Tahoma,Arial,sans-serif;cursor:pointer}
+/* Targeted accessibility and RTL support */
+:focus-visible{outline:2px solid #ff7184;outline-offset:3px}
+.menu:focus-visible,.lang-toggle:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid #ff8797;outline-offset:4px}
+.menu{cursor:pointer}
+[dir="rtl"] body{direction:rtl}
+[dir="rtl"] .eyebrow b{margin-right:0;margin-left:8px}
+[dir="rtl"] .eyebrow span{margin-left:0;margin-right:8px}
+[dir="rtl"] .copy,[dir="rtl"] .heading,[dir="rtl"] .howgrid>div:first-child,[dir="rtl"] .downloadbox>div:first-child,[dir="rtl"] .faq,[dir="rtl"] .lastinner>div{text-align:right}
+[dir="rtl"] .actions,[dir="rtl"] .pills,[dir="rtl"] .notice,[dir="rtl"] .steps article{direction:rtl}
+[dir="rtl"] .tag{right:auto;left:-15px}
+[dir="rtl"] .strip{direction:rtl}
+[dir="rtl"] .app aside{direction:ltr}
+[dir="rtl"] .downloadbox .get{direction:rtl}
+@media(max-width:640px){[dir="rtl"] .tag{left:-4px;right:auto}}
