@@ -1,16 +1,46 @@
-const menu=document.querySelector(".menu"),nav=document.querySelector("nav");
+const menu=document.querySelector(".menu"),nav=document.querySelector("#primary-nav");
 if(menu&&nav){
-  menu.addEventListener("click",()=>{
-    const open=nav.classList.toggle("open");
-    menu.setAttribute("aria-expanded",String(open));
-    menu.setAttribute("aria-label",open?"Close navigation":"Open navigation");
-  });
-  nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{
-    nav.classList.remove("open");
-    menu.setAttribute("aria-expanded","false");
-  }));
+  const closeMenu=()=>{nav.classList.remove("open");menu.setAttribute("aria-expanded","false");menu.setAttribute("aria-label","Open navigation");};
+  menu.addEventListener("click",()=>{const open=nav.classList.toggle("open");menu.setAttribute("aria-expanded",String(open));menu.setAttribute("aria-label",open?"Close navigation":"Open navigation");});
+  nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",closeMenu));
+  document.addEventListener("keydown",event=>{if(event.key==="Escape"&&nav.classList.contains("open")){closeMenu();menu.focus();}});
 }
-const year=document.getElementById("year");
-if(year)year.textContent=new Date().getFullYear();
-document.documentElement.lang="en";
-document.documentElement.dir="ltr";
+const year=document.getElementById("year");if(year)year.textContent=new Date().getFullYear();
+const languageButton=document.querySelector(".lang-toggle");
+const translations={
+"WINDOWS SYSTEM MONITOR":"پایشگر سیستم ویندوز","BY ZYVORA":"ساختهٔ زیوورا",
+"Your system.":"سیستم شما.","At a glance.":"در یک نگاه.",
+"A focused desktop dashboard for the essentials: CPU, memory, storage, processes and network activity. Clear system insight, without the clutter.":"داشبوردی متمرکز برای پردازنده، حافظه، ذخیره‌سازی، فرایندها و شبکه؛ اطلاعاتی روشن و بدون شلوغی.",
+"Get ZCore":"دریافت ZCore","Explore features ↘":"مشاهدهٔ امکانات ↘","Windows x64":"ویندوز ۶۴ بیتی","Free build":"نسخهٔ رایگان",
+"Overview":"نمای کلی","Your PC at a glance":"رایانهٔ شما در یک نگاه","SYSTEM ONLINE":"سیستم فعال","CPU":"پردازنده","MEMORY":"حافظه","STORAGE":"ذخیره‌سازی","PROCESSES":"فرایندها","Active processes":"فرایندهای فعال","CPU ACTIVITY — HISTORY":"تاریخچهٔ فعالیت پردازنده","MEMORY PRESSURE — HISTORY":"تاریخچهٔ مصرف حافظه","UI PREVIEW":"پیش‌نمایش رابط کاربری",
+"ONE CLEAN WORKSPACE":"یک فضای کاری یکپارچه","REAL-TIME SYSTEM SNAPSHOT":"نمای لحظه‌ای سیستم","BUILT WITH ZYVORA":"ساخته‌شده با زیوورا",
+"01 / CAPABILITIES":"۰۱ / قابلیت‌ها","Everything important.":"تمام چیزهای مهم.","Nothing in the way.":"بدون موارد اضافی.","Keep an eye on the parts of your PC that matter, from one dark, focused interface.":"از طریق یک رابط تیره و متمرکز، بخش‌های مهم رایانه‌تان را زیر نظر بگیرید.",
+"01 — PERFORMANCE":"۰۱ — کارایی","See how your PC is doing.":"وضعیت رایانه‌تان را ببینید.","Follow CPU load, memory usage and activity history in a single view. Spot changes without digging through multiple screens.":"بار پردازنده، مصرف حافظه و تاریخچهٔ فعالیت را در یک نما دنبال کنید.",
+"02 — PROCESSES":"۰۲ — فرایندها","Know what's running.":"از برنامه‌های در حال اجرا باخبر شوید.","Search active processes and inspect their IDs, CPU and memory usage.":"فرایندهای فعال را جست‌وجو و شناسه و میزان مصرف آن‌ها را بررسی کنید.",
+"03 — STORAGE":"۰۳ — ذخیره‌سازی","Understand your space.":"فضای ذخیره‌سازی را بررسی کنید.","Review detected volumes, file systems, used space and free capacity.":"درایوها، فایل‌سیستم، فضای استفاده‌شده و فضای آزاد را ببینید.",
+"04 — NETWORK":"۰۴ — شبکه","Track network activity.":"فعالیت شبکه را دنبال کنید.","View transfer rates and available network interface statistics.":"سرعت انتقال و آمار رابط‌های شبکه را مشاهده کنید.",
+"05 — COMPACT VIEW":"۰۵ — نمای فشرده","Keep it close.":"همیشه در دسترس","Switch to a circular widget showing CPU and RAM usage, plus CPU temperature when your hardware exposes a sensor.":"به ابزارک دایره‌ای تغییر دهید تا مصرف پردازنده و رم و در صورت پشتیبانی حسگر، دمای پردازنده را ببینید.",
+"02 / GET STARTED":"۰۲ / شروع به کار","Up and running":"آمادهٔ استفاده","in a few steps.":"در چند مرحله.","Download the latest build, install it on your Windows PC, and open your system overview.":"آخرین نسخه را دریافت و روی ویندوز نصب کنید، سپس نمای کلی سیستم را باز کنید.","Go to download ↗":"رفتن به دانلود ↗",
+"Download":"دانلود","Get the x64 installer from the official ZCore build page.":"نسخهٔ نصبی ۶۴ بیتی را دریافت کنید.","Install":"نصب","Run the setup package and follow the Windows installer.":"بستهٔ نصب را اجرا و مراحل نصب را دنبال کنید.","Monitor":"پایش","Open ZCore and explore your system dashboard.":"ZCore را باز و داشبورد را بررسی کنید.",
+"DOWNLOAD CENTER":"مرکز دانلود","Choose your":"انتخاب کنید","platform.":"پلتفرم را.","Choose the Windows package that fits your needs. Both downloads are hosted by UUpload.":"بستهٔ ویندوز متناسب با نیازتان را انتخاب کنید. هر دو فایل روی UUpload میزبانی می‌شوند.","OFFICIAL DOWNLOADS":"دانلودهای رسمی","Windows 64-bit · Installer":"ویندوز ۶۴ بیتی · نصبی","Portable · No installation":"قابل‌حمل · بدون نصب","Android · Coming soon":"اندروید · به‌زودی","Linux · Coming soon":"لینوکس · به‌زودی","Windows packages are hosted on UUpload. Android and Linux versions are not available yet.":"بسته‌های ویندوز روی UUpload میزبانی می‌شوند. نسخه‌های اندروید و لینوکس هنوز در دسترس نیستند.",
+"Third-party hosting notice:":"اطلاعیهٔ میزبانی شخص ثالث:","UUpload only hosts the files. UUpload is not a sponsor, partner, or endorser of ZCore or Zyvora. The download links lead to the UUpload website.":"UUpload فقط میزبان فایل‌هاست و اسپانسر یا شریک ZCore و Zyvora نیست. پیوندها به وب‌سایت UUpload می‌روند.",
+"03 / QUESTIONS":"۰۳ / پرسش‌ها","Good to":"خوب است","know.":"بدانید.","Short answers about ZCore, compatibility and downloads.":"پاسخ‌هایی دربارهٔ ZCore، سازگاری و دانلودها.",
+"What is ZCore?":"ZCore چیست؟","ZCore is a Windows desktop system monitor by Zyvora. It brings CPU, memory, storage, process, network and system information into one interface.":"ZCore ابزار پایش سیستم ویندوزی از Zyvora است که اطلاعات پردازنده، حافظه، ذخیره‌سازی، فرایندها، شبکه و سیستم را در یک رابط نمایش می‌دهد.",
+"Which Windows versions are supported?":"کدام نسخه‌های ویندوز پشتیبانی می‌شوند؟","ZCore targets 64-bit Windows. Check the project repository and release notes for current compatibility details.":"ZCore برای ویندوز ۶۴ بیتی ارائه شده است. جزئیات سازگاری را در مخزن پروژه بررسی کنید.",
+"Is ZCore free?":"آیا ZCore رایگان است؟","Yes. The current Windows packages are provided free. The files are hosted by UUpload, an independent service that is not affiliated with or sponsoring ZCore or Zyvora.":"بله. بسته‌های فعلی ویندوز رایگان هستند و توسط UUpload، سرویس مستقل میزبانی فایل، میزبانی می‌شوند.",
+"Does CPU temperature work on every PC?":"آیا دمای پردازنده در همهٔ رایانه‌ها نمایش داده می‌شود؟","No. Temperature is displayed only when Windows and the available hardware sensors expose a readable CPU temperature value.":"خیر. دما فقط در صورت دسترسی ویندوز به مقدار قابل‌خواندن از حسگر سخت‌افزاری نمایش داده می‌شود.",
+"What should I know about privacy?":"دربارهٔ حریم خصوصی چه باید بدانم؟","This website is a static information and download page. It does not contain an account system, contact form or embedded analytics. Your browser connects to GitHub Pages to load the site and Google Fonts for typography; those services may process connection data under their own privacy policies. Download links open UUpload. The desktop app is separate: this website does not establish whether the app sends data online. Do not infer app telemetry behavior from this page.":"این وب‌سایت صفحه‌ای ایستا برای اطلاعات و دانلود است و سیستم حساب کاربری، فرم تماس یا ابزار تحلیل‌گر ندارد. مرورگر برای بارگذاری سایت به GitHub Pages و برای فونت‌ها به Google Fonts متصل می‌شود؛ این سرویس‌ها ممکن است داده‌های اتصال را طبق سیاست خود پردازش کنند. لینک‌های دانلود UUpload را باز می‌کنند. برنامهٔ دسکتاپ جداست و این صفحه مشخص نمی‌کند که برنامه داده‌ای آنلاین ارسال می‌کند یا نه.",
+"What are the system requirements?":"نیازمندی‌های سیستم چیست؟","The available downloads are for 64-bit Windows. A minimum Windows release, processor, memory and graphics requirement has not been published.":"دانلودهای موجود برای ویندوز ۶۴ بیتی هستند. حداقل نسخهٔ ویندوز و نیازمندی پردازنده، حافظه و گرافیک منتشر نشده است.",
+"What is the current version and changelog?":"نسخهٔ فعلی و تغییرات کجا هستند؟","The website metadata currently identifies version 2.0.0, but the downloaded archive version has not been independently confirmed here. No dated changelog is currently published on this website.":"فرادادهٔ وب‌سایت نسخهٔ 2.0.0 را مشخص می‌کند، اما نسخهٔ داخل فایل دانلودی مستقلاً تأیید نشده است. فهرست تغییرات تاریخ‌دار منتشر نشده است.",
+"ZYVORA / BUILD · CREATE · INNOVATE":"ZYVORA / بساز · خلق کن · نوآوری کن","Clarity for your":"شفافیت برای","everyday machine.":"رایانهٔ روزمرهٔ شما.","Explore ZCore ↑":"ZCore را ببینید ↑","Build. Create. Innovate.":"بساز. خلق کن. نوآوری کن.","Zyvora on GitHub ↗":"Zyvora در GitHub ↗","Privacy":"حریم خصوصی","All rights reserved.":"تمام حقوق محفوظ است."
+};
+function applyLanguage(lang){
+ const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;
+ while((n=walker.nextNode())){if(!n.hasAttribute?.("data-x")){}if(n.__sourceText===undefined)n.__sourceText=n.nodeValue;const raw=n.__sourceText,trim=raw.trim(),t=translations[trim];n.nodeValue=lang==="fa"&&t?raw.replace(trim,t):raw;}
+ document.documentElement.lang=lang==="fa"?"fa":"en";document.documentElement.dir=lang==="fa"?"rtl":"ltr";
+ if(languageButton){languageButton.textContent=lang==="fa"?"English":"فارسی";languageButton.setAttribute("aria-pressed",String(lang==="fa"));languageButton.setAttribute("aria-label",lang==="fa"?"Switch to English":"تغییر زبان به فارسی");}
+ try{localStorage.setItem("zcore-language",lang);}catch(e){}
+}
+let saved="en";try{saved=localStorage.getItem("zcore-language")==="fa"?"fa":"en";}catch(e){}
+if(languageButton)languageButton.addEventListener("click",()=>applyLanguage(document.documentElement.lang==="fa"?"en":"fa"));
+applyLanguage(saved);
