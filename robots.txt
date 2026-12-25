@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zyvora-z.github.io/ZCore-WEB/sitemap.xml
