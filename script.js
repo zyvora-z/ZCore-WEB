@@ -58,4 +58,4 @@ try{localStorage.setItem("zcore-language",lang)}catch(e){}
 }
 window.setZCoreLanguage=setLanguage;
 if(languageButton){languageButton.type="button";languageButton.addEventListener("click",()=>setLanguage(document.documentElement.lang==="fa"?"en":"fa"));}
-let saved="fa";try{saved=localStorage.getItem("zcore-language")||"fa"}catch(e){}setLanguage(saved==="en"?"en":"fa");
+let saved="en";try{saved=localStorage.getItem("zcore-language")||"en"}catch(e){}setLanguage(saved==="fa"?"fa":"en");
