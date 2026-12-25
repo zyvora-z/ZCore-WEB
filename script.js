@@ -1,6 +1,7 @@
 const menu=document.querySelector(".menu"),nav=document.querySelector("nav");if(menu&&nav){menu.addEventListener("click",()=>{const open=nav.classList.toggle("open");menu.setAttribute("aria-expanded",String(open));menu.setAttribute("aria-label",open?"Close navigation":"Open navigation")});nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");menu.setAttribute("aria-expanded","false")}))}
 const year=document.getElementById("year");if(year)year.textContent=new Date().getFullYear();
 const languageButton=document.querySelector(".lang-toggle");
+const metricTranslations={fa:{labels:["پردازنده","حافظه","فضای ذخیره‌سازی","فرایندها"],details:["۸ پردازنده منطقی","۴٫۰ گیگابایت / ۷٫۹ گیگابایت","۹۵٫۴ گیگابایت فضای آزاد","فرایندهای فعال"]},en:{labels:["CPU","MEMORY","STORAGE","PROCESSES"],details:["8 logical processors","4.0 GB / 7.9 GB","95.4 GB free","Active processes"]}};
 const translations={
 fa:{
 nav:["امکانات","راهنمای شروع","پرسش‌های متداول","دانلود ↗"],
@@ -29,6 +30,7 @@ setText(document.querySelector(".hero h1"),t.heroTitle);setText(document.querySe
 const heroBtns=document.querySelectorAll(".hero .actions .btn");if(heroBtns[0])heroBtns[0].innerHTML=t.get+" <strong>↓</strong>";if(heroBtns[1])heroBtns[1].textContent=t.explore+" ↘";
 document.querySelectorAll(".copy .pills span").forEach((e,i)=>e.textContent=t.pills[i]||e.textContent);
 const aside=document.querySelectorAll(".app aside");if(aside.length){const labels=aside[0].querySelectorAll("b,span");t.mock.slice(0,6).forEach((v,i)=>{if(labels[i])labels[i].textContent=(i===0?"▣  ":"")+v});const sm=aside[0].querySelector("small");if(sm)sm.textContent=t.mock[6]}
+document.querySelectorAll(".metrics article").forEach((e,i)=>{const label=e.querySelector("small"),detail=e.querySelector("span");if(label)label.textContent=metricTranslations[lang].labels[i];if(detail)detail.textContent=metricTranslations[lang].details[i]});
 const dash=document.querySelector(".dashhead b");setText(dash,t.mock[7]);const online=document.querySelector(".dashhead label");if(online)online.textContent=fa?"● سیستم فعال است":"● SYSTEM ONLINE";
 const chartLabels=document.querySelectorAll(".charts small");chartLabels.forEach((e,i)=>e.textContent=t.mock[10+i]||e.textContent);
 setText(document.querySelector(".strip .wrap"),t.strip);
@@ -54,5 +56,6 @@ const twDesc=document.querySelector('meta[name="twitter:description"]');if(twDes
 const enSchema=document.getElementById("faq-schema-en"),faSchema=document.getElementById("faq-schema-fa");if(enSchema)enSchema.disabled=fa;if(faSchema)faSchema.disabled=!fa;
 try{localStorage.setItem("zcore-language",lang)}catch(e){}
 }
-if(languageButton)languageButton.addEventListener("click",()=>setLanguage(document.documentElement.lang==="fa"?"en":"fa"));
+window.setZCoreLanguage=setLanguage;
+if(languageButton){languageButton.type="button";languageButton.addEventListener("click",()=>setLanguage(document.documentElement.lang==="fa"?"en":"fa"));}
 let saved="en";try{saved=localStorage.getItem("zcore-language")||"en"}catch(e){}setLanguage(saved==="fa"?"fa":"en");
