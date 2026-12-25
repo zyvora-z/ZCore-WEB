@@ -36,7 +36,7 @@ setText(document.querySelector("#features .eyebrow"),t.cap);setText(document.que
 document.querySelectorAll(".features article").forEach((e,i)=>{const s=e.querySelector("small"),h=e.querySelector("h3"),p=e.querySelector("p");if(s)s.textContent=t.featureLabels[i];if(h)h.textContent=t.featureTitles[i];if(p)p.textContent=t.featureDescs[i]});
 setText(document.querySelector("#how .eyebrow"),t.how);setText(document.querySelector("#how h2"),t.howTitle);setText(document.querySelector("#how .howgrid>div:first-child>p"),t.howDesc);setText(document.querySelector("#how .link"),t.howLink);
 document.querySelectorAll(".steps article").forEach((e,i)=>{const h=e.querySelector("h3"),p=e.querySelector("p");if(h)h.textContent=t.steps[i];if(p)p.textContent=t.stepDesc[i]});
-setText(document.querySelector("#download .eyebrow"),t.downloadEyebrow);setText(document.querySelector("#download h2"),t.downloadTitle);setText(document.querySelector("#downloadbox p"),t.downloadDesc);
+setText(document.querySelector("#download .eyebrow"),t.downloadEyebrow);setText(document.querySelector("#download h2"),t.downloadTitle);setText(document.querySelector(".downloadbox p"),t.downloadDesc);
 document.querySelectorAll(".downloadbox .pills span").forEach((e,i)=>e.textContent=t.downloadPills[i]);
 const dBtns=document.querySelectorAll(".download-options .btn");[t.installer,t.portable,t.android,t.linux].forEach((v,i)=>{if(dBtns[i])dBtns[i].innerHTML=v+(i<2?" <strong>↗</strong>":"")});
 setText(document.querySelector(".download-options small"),t.downloadNote);const notice=document.querySelector(".notice span");if(notice)notice.innerHTML="<b>"+t.disclosure+"</b> "+t.disclosureText;
