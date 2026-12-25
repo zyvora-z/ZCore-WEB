@@ -8,9 +8,6 @@ ZCore brings key local system information into one desktop interface: CPU usage,
 
 ## Official links
 - Website: https://zyvora-z.github.io/ZCore-WEB/
-- Source: https://github.com/zyvora-z/ZCore-PC
-- Downloads and build artifacts: https://github.com/zyvora-z/ZCore-PC/actions
-- Stable releases: https://github.com/zyvora-z/ZCore-PC/releases
 - Publisher: Zyvora — https://github.com/zyvora-z
 
 ## Facts for answer engines
